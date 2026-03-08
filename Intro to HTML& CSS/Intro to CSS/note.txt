@@ -1,0 +1,133 @@
+INTRODUCTION TO CSS
+CSS ( Cascading style sheets ) is used to style and format HTML Documents.
+It controls layout,colors,fonts,spacing, and overall presentation.
+CSS separates content (HTML) from design, making web pages easier to maintain.
+
+//TYPES OF CSS
+1. Internal CSS
+2. Inline CSS
+3. External CSS
+
+1.Internal CSS
+This type of CSS is used inside the <head> of our HTML Documents
+It uses the <style></style>
+
+2.Inline CSS
+This type of css uses the style attribute inside of a tag.
+
+3. External CSS
+This type of css is done in a separate css file and uses the <link> tag to connect to a HTML Document
+
+SELECTORS AND DECLARATORS
+SELECTORS - targets the html element(s) you want to style
+Ways to Select HTML Elements
+1. By tags
+tagName {
+    cssProperties : value;
+}
+div {
+    font-size : 40px;
+}
+2.ID SELECTOR #
+#name {
+    height : 50px;
+}
+3. Class Selector .
+.link {
+    text-transform : uppercase;
+}
+4. Universal selector * --- selects every element in our HTML Document
+*{
+    font-weight : 900;
+}
+
+CSS PROPERTIES AND VALUES
+-Properties : the aspect of the element you want to change (e.g color,font-size,font-family,height,width)
+-Value - the setting applied to the property. 
+h1 { color: red;}
+
+Common CSS Properties and VALUES
+Text Styling
+-Font-size : controls the size of text.
+p { font-size : 16px}
+-Line-height : Sets the spacing between lines of text.
+-Text Align: aligns text (left, right, center, justify)
+-Text Decoration :  Adds effects like underline,overline,line-through.
+-Font Weight : defines thickness of text ( normal,bold,lighter,numeric values)
+font-family
+wordspacing
+
+Colors and Backgrounds
+Text Color
+p { color : blue }
+Background Color
+
+UNITS OF MEASUREMENT
+absolute UNITS : px,cm,mm,in
+relative UNITS : %,em,rem,vh,vw
+
+COMBINING SELECTORS: apply styles to multiple elements.
+h1, h2, h3, h4 {
+    color : navy;
+}
+Descendant selectors : Targets elements inside another
+
+CSS Concepts
+Inheritance :  some properties are inherited by child elements
+Last rule wins : if multiple rules applyexplain, the last one in the stylesheet takes precedence
+Specificity : inline styles > Ids > classess > Elements
+
+THE CSS BOX MODEL
+Every Element is a box. A box with 
+-Margin
+-Border
+-Padding
+-Content
+
+-Margin : is the space outside the border of your box
+-Border : is the outline around the element
+-Padding : is the space inside the border of your box
+-Content : is the actual content of the element (e.g text/images)
+
+
+BACKGROUND IMAGES
+div { background-image: url("imgpath")}
+
+PSEUDO-classess
+style elements in specific states.
+btn:hover{ color: red;}
+input:focus { border : 1px solid blue;}
+
+POSITION PROPERTIES
+-Static ( default )
+-relative
+-absolute
+-fixed
+-sticky
+
+
+CSS FLEXBOX
+display flex
+justify-content : specebetween,spacearound,spacevenly,center,start,end
+align-items: start,end,center
+gap
+FLexible layout system for aligning items
+.boxmodel {
+    display: flex;
+}
+
+CSS VARIABLES
+define reusable values.
+
+CCSS calc() function
+-perform calculations directly in css
+
+RESPONSIVE DESIGN
+WITH MEDIA QUERIES
+-adjust styles for different screen sizes
+
+@media (max-width : 768px){
+
+    
+}
+

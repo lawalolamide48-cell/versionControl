@@ -1,0 +1,18 @@
+VERSION CONTROL
+    Is a system  responsible for managing modifications to digital works, with each revision having a timestamp and showing its difference to the previous revision
+
+    GIT (version control software)
+    Git is a distributed verison control system that tracks changes in code.
+    It allows developers to revert, branch and merge code safely.
+    ======it enables collaboration without overwriting each other's work.
+
+    GITHUB
+    Github is a cloud-based platform built on GIT.
+    It provides hosting for repositories, collaboration tools, and integration with CI/CD pipelines.
+    Developers can 
+    -Create remote repositories,
+    -Share code publicly or privately.
+    -Manage contributions via issues, pull request, and discussions.
+
+    CREATING REPOSITORIES ON GITHUB
+    Initialize locally with git init or directky on GITHUB

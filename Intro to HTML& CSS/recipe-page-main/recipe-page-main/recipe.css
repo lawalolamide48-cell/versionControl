@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+body{
+    box-sizing: border-box;
+    margin: 50px;
+    padding: 0px;
+    background: hsl(30, 54%, 90%);
+}
+
+.card{
+    margin: auto;
+    background: #ffffff;
+    width: 700px;
+    padding: 30px;
+    border: 0px;
+    border-radius: 15px;
+}
+
+#omelette-img{
+    width: 100%;
+    border-radius: 20px;
+}
+#sectionOne h1{
+     font-family: "Young Serif", serif;
+     font-weight: 400;
+     font-size: 35px;
+}
+#sectionOne p{
+    font-family: "Outfit", sans-serif;
+    font-size: 17px;
+}
+#sectionOne div{
+    width: 100%;
+    padding: 5px 0px 5px 0px;
+    background: hsl(330, 100%, 98%);
+    border: 0px;
+    border-radius: 5px;
+}
+#sectionOne div p{
+    color: hsl(332, 51%, 32%);
+    font-weight: 600;
+    padding-left: 22px;
+    font-size: 22px;
+}
+#sectionOne div ul{
+    color: hsl(332, 51%, 32%);;
+}
+#sectionOne div ul li p{
+    color: hsl(30, 10%, 34%);
+    font-size: 16px;
+}
+
+#ingredients h1{
+     font-family: "Young Serif", serif;
+     font-size: 30px;
+     font-weight: 300;
+     color: hsl(14, 45%, 36%);
+}
+#ingredients ul{
+     color: hsl(14, 45%, 36%);
+}
+#ingredients div{
+    margin-left: -20px;
+    padding-bottom: 20px;
+}
+#ingredients ul li p{
+    color: hsl(30, 10%, 34%);
+    font-size: 16px;
+    padding-left: 20px;
+}
+#instructions h1{
+    font-family: "Young Serif", serif;
+     font-size: 30px;
+     font-weight: 300;
+     color: hsl(14, 45%, 36%);
+}
+#instructions ol{
+    color: hsl(14, 45%, 36%);
+    padding-bottom: 20px;
+}
+#instructions ol li p{
+    color: hsl(30, 10%, 34%);
+    font-size: 18px;
+    padding-left: 20px;
+}
+#nutrition h1{
+     font-family: "Young Serif", serif;
+     font-size: 30px;
+     font-weight: 300;
+     color: hsl(14, 45%, 36%);
+}
+#nutrition p{
+    font-family: "Outfit", sans-serif;
+    font-size: 17px;
+    color: hsl(30, 10%, 34%);  
+}
+#calories{
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}

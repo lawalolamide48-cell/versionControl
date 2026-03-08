@@ -1,0 +1,79 @@
+body {
+    background-color: wheat;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 2;
+    padding: 40px 0;
+}
+
+.card {
+    width: 700px;
+    background: blanchedalmond;
+    margin: 200px;
+    padding: 30px;
+    border-radius: 15px;
+
+}
+
+.recipe-img {
+    max-width: 100%;   /* scales with container */
+    height: auto;      /* keeps proportions */
+    border-radius: 20px; /* softer rounded corners */
+    display: block;
+    margin: 0 auto;    /* centers the image */
+
+}
+
+
+h1 {
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+.description {
+    color: black;
+    line-height: 1.6;
+}
+
+.prep-box {
+    background-color: pink;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.prep-box h3 {
+    margin-top: 0;
+    color: brown;
+}
+
+h2 {
+    color: white;
+    margin-top: 40px;
+}
+
+.instructions li {
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: brown;
+    margin-top: 30px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid white;
+    margin: 25px 0;
+}
+
+/* Nutrition List Styling */
+
+.nutrition {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.nutrition li {
+    margin-bottom: 10px;
+}

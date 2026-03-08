@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+:root{
+    --Softred: hsl(7, 99%, 70%);
+    --Yellow: hsl(51, 100%, 49%);
+    --Darkdesaturatedcyan: hsl(167, 40%, 24%);
+    --Darkblue: hsl(198, 62%, 26%);
+    --Darkmoderatecyan: hsl(168, 34%, 41%);
+    --Verydarkdesaturatedblue: hsl(212, 27%, 19%);
+    --Verydarkgrayishblue: hsl(213, 9%, 39%);
+    --Darkgrayishblue: hsl(232, 10%, 55%);
+    --Grayishblue: hsl(210, 4%, 67%);
+    --White: hsl(0, 0%, 100%);
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-image: url("./images/desktop/image-header.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    padding: 15px;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button{
+    display: none;
+}
+.navLinks{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+.navLinks a{
+    color: var(--White);
+    text-decoration: none;
+    font-size: 14px;
+    font-family: "Barlow", sans-serif;
+}
+#whiteLink{
+    color: var(--Verydarkdesaturatedblue);
+    background: var(--White);
+    border-radius: 20px;
+    padding: 8px 12px;
+    font-weight: 600;
+    font-family: "Fraunces", serif;
+    text-transform: uppercase;
+}
+
+.heroSection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    position: absolute;
+    top: 30%;
+    left: 30%;
+}
+.heroSection h1{
+    color: var(--White);
+    font-family: "Fraunces", serif;
+    font-size: 40px;
+}
+.heroSection img{
+    height: 80px;
+
+}
+.layout{
+    display: flex;
+}
+.layout div{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+    gap: 20px;
+}
+.layout img{
+    width: 50%;
+}
+
+.desphoto{
+    display: flex;
+    width: 100%;
+}
+.design, .photography{
+    width: 50%;
+    position: relative;
+}
+.design img, .photography img{
+    width: 100%;
+}
+.design div, .photography div{
+    position: absolute;
+    bottom: 60px;
+    width: 325px;
+    left: calc(40% / 2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.testimonials{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0px;
+}
+.testimonials h1{
+    text-transform: uppercase;
+    font-size: 20px;
+    letter-spacing: 8px;
+    color: var(--Grayishblue);
+    font-weight: 900;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-top: 50px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+}
+.card img{
+    border-radius: 100%;
+    width: 60px;
+}
+.cardParagraph{
+    padding: 30px;
+}
+.clientName{
+    font-weight: bolder;
+    font-size: 20px;
+
+}
+.clientJob{
+    color: var(--Darkgrayishblue);
+    padding-top: 5px;
+}
+.imgSect{
+    display: flex;
+}
+.imgSect img{
+    width: 25%;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0px;
+    gap: 30px;
+    background-color: var(--Darkmoderatecyan);
+}
+.footerLogo{
+    color: var(--Darkdesaturatedcyan);
+    font-weight: 800;
+    font-size: 30px;
+}
+.footerLinks{
+    display: flex;
+    gap: 40px;
+}
+.footerLinks a{
+    text-decoration: none;
+    color: var(--Darkdesaturatedcyan);
+    font-weight: 600;
+}
+.footerIcons{
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 425px ) {
+    header{
+        padding: 20px;
+    }
+    button {
+        display: flex;
+        background: transparent;
+        border: none;
+    }
+    .navLinks{
+        display: none;
+    }
+    .heroSection{
+        top: 20%;
+        left: 5%;
+        text-align: center;
+    }
+    .layout{
+        flex-direction: column;
+    }
+    .layout div, .layout img{
+        width: 100%;
+    }
+    .diffLayout{
+        flex-direction: column-reverse;
+    }
+    .desphoto{
+        flex-direction: column;
+    }
+    .design, .photography{
+        width: 100%;
+    }
+    .photography{
+        margin-top: -4px;
+    }
+    .testimonials h1{
+        font-size: 16px;
+    }
+    .container{
+        flex-direction: column;
+    }
+    .imgSect{
+        flex-wrap: wrap;
+    }
+    .imgSect img{
+        width: 50%;
+    }
+    .design div, .photography div{
+        left: calc(20% / 2);
+    }
+}

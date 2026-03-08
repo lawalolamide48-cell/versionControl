@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+:root{
+ --White: hsl(0, 0%, 100%);
+ --Stone100: hsl(30, 54%, 90%);
+ --Stone150: hsl(30, 18%, 87%);
+ --Stone600: hsl(30, 10%, 34%);
+ --Stone900: hsl(24, 5%, 18%);
+
+ --Brown800: hsl(14, 45%, 36%);
+
+ --Rose800: hsl(332, 51%, 32%);
+  --Rose50: hsl(330, 100%, 98%);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: var(--Stone100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0px;
+}
+.card{
+    background-color: var(--White);
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    padding: 20px;
+    border-radius: 15px;
+    
+}
+
+img{
+    border-radius: 10px;
+    width: 98%;
+}
+h1{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    padding: 12px 0px;
+}
+p{
+    font-family: "Outfit", sans-serif;
+    line-height: 16px;
+    font-size: 16px;
+    color: var(--Stone600);
+}
+
+.prep{
+    background-color: var(--Rose50);
+    padding: 20px;
+}
+
+.prep h2{
+    font-family: "Outfit", sans-serif;
+    font-size: 24px;
+    color: var(--Rose800);
+}
+.prep ul{
+    padding: 10px 0px;
+}
+.prep ul li::marker{
+    color: var(--Rose800);
+}
+.prep ul li{
+    color: var(--Stone600);
+    padding: 3px 8px;
+}
+.prep ul li span{
+    font-weight: 800;
+    color: var(--Stone600);
+}
+
+.ingredients{
+    padding: 0px 0px 20px 20px;
+}
+.ingredients h2{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    padding: 12px 0px;
+    color: var(--Brown800);
+}
+.ingredients ul li::marker{
+    color: var(--Brown800);
+}
+.ingredients ul li{
+    padding: 3px 8px;
+    color: var(--Stone600);
+}
+

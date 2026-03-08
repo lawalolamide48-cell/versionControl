@@ -1,0 +1,50 @@
+:root{
+    --mainColor : black;
+    --TextColor: gray;
+    --btnBgColor: blue;
+    --Heading: red;
+}
+
+.boxModel{
+    width: 1400px;
+    /* display: flex; */
+    /* justify-content :; */
+    /* align-items: center; */
+    gap: 50px;
+    height: 500px;
+    border: 1px solid var(--btnBgColor);
+    /* position: relative; */
+}
+
+
+.box1, .box2, .box3{
+    
+    border: 1px solid black;
+    /* background-color: var(--mainColor); */
+    /* margin: auto;
+    padding: 20px;
+    background-image: url("https://img.freepik.com/free-photo/lavender-field-sunset-near-valensole_268835-3910.jpg?semt=ais_rp_progressive&w=740&q=80"); */
+    /* background-repeat: repeat; */
+    /* background-size: 500px; */
+    /* background-position: left; */
+    /* position: fixed;
+    top: 0px; */
+}
+
+
+p{
+    text-decoration: line-through;
+}
+
+
+@media (max-width:390px ){
+    .boxModel{
+        width: 200px;
+    }
+
+}
+@media (max-width: 750px){
+    .boxModel{
+        width: 500px
+    }
+}

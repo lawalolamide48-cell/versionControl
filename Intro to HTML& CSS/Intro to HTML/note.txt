@@ -1,0 +1,67 @@
+INTRODUCTION TO HTML
+Brief History of the Web
+-The world wide web was in invented in 1989 by Tim Berners-Lee.
+-HTML (HyperText Markup Language) was introduced as the standard language for creating web pages.
+-Early versions were simple, focusing on text and hyperlinks. Later versions added multimedia, forms and semantic structure.
+-Today, HTML5 is the latest version, supporting audio,video and responsive design.
+
+
+ELEMENTS
+ELEMENTS are the building blocks of HTML
+-Each elements represents a piece of content ( e.g headings, paragraphs, images, hyperlinks)
+HEADINGS
+Heading1 - heading6
+paragraph
+images
+
+TAGS
+Tags are used to mark up content in HTML
+They usually come in pairs: an opening tag <h1> and a closing tag </h1>.
+example: <h1>Heading</h1>
+<p>This is a paragraph</p>
+
+IMAGES
+Inserted using <img> tag
+self closing (no closing tag)
+example <img src="image.jpg" alt="description" >
+
+ATTRIBUTES
+Attributes provide additional information about elements
+They are written inside the opening tag.
+examples
+<img src="image.jpg" alt="description" >
+src specifies the image source
+alt provides alternative text
+<a href="">This is an anchor tag </a>
+href attribute defines the destination URL
+
+HYPERLINKS
+-created using the <a> tag (anchor tag)
+example <a href="https://www.google.com">Visit google </a>
+
+FORM AND INPUT TAGS
+Form tag collects user inputs
+example
+<form>
+<input type="text">
+</form>
+
+Table Tags
+Table organizes data in rows and colums.
+Common Tags
+<table> ---- defines the table
+<tr> table rows
+<td> table data cell
+<th> table header cell
+</table> 
+
+
+SEMANTIC AND NON-SEMANTIC TAGS
+semantic tags are tags that clearly describe their meaning
+example <header>, <footer>,<section>,<nav>
+
+Non semantic tags are tags that dont convey meaning, only structure
+exapmle <div>, <span>
+
+
+
