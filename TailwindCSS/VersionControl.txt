@@ -16,3 +16,6 @@ VERSION CONTROL
 
     CREATING REPOSITORIES ON GITHUB
     Initialize locally with git init or directky on GITHUB
+
+    Branches allow isolated development track.
+    Example: git branch feature login.
