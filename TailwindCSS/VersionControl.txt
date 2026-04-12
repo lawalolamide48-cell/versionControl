@@ -16,6 +16,38 @@ VERSION CONTROL
 
     CREATING REPOSITORIES ON GITHUB
     Initialize locally with git init or directky on GITHUB
+    Cloning a repo-git clone repoURL
 
     Branches allow isolated development track.
     Example: git branch feature login.
+    Merging Branches: combine changes back into the main branch using git merge
+
+    COMMITS
+    Commits are snapshots of code changes.
+    ---Descriptive commit messages (e.g "fix login bug by updating validation logic")
+    command : git commit -m "message"
+
+    PULL REQUESTS
+    A pull request is a request to merge changes into another brance (often main)
+    -Used for collaboration
+    -developers review code
+    -suggest improvements
+    -approve or reject changes
+    Essential for contributing to pen source projects.
+
+
+Git commands
+git init ---- for initializing a repository
+git add . ---- got adding folders/files to your repo
+git commit -m "messgae" --- for descritive snapshots
+git branch --- to view list of branched created
+git branch branchName ---- to create a new branch
+git checkout braanchName / git switch branchName ----  to switch to an existing branch
+git remote ---- to manage connections to remote repo
+git remote origin repoUrl --- for adding remote connections to the repo repoUrl
+git push --- uploads your commits to remote repository
+
+DEPLOYMENT
+
+
+

@@ -1,0 +1,36 @@
+Intro to Javascript
+Javascript is a programming language of the web, used to make websites interactive, dynamic, and responsive. It runs directly in browsers, works alongside HTML and CSS, and is also widely used on the servers through NODE.JS.
+It runs on Node V8 engine.
+
+JS BASICS
+- Variables
+Variables are like containers that hold value, stire data.
+CREATING AND NAMING VARIABLES.
+variables can be declared using
+Let constructor
+var constructor
+const constructor
+
+let constructor
+ can be reassigned and can't be redeclated
+
+var constructor
+ can be reassigned and redeclated
+
+const constructor
+can't be reassigned or redeclared
+
+-DATATYPE
+Primitive DATATYPE
+Complex DATATYPE
+
+Primitive DATATYPE
+strings 
+numbers
+boolean
+undefined
+null
+
+Complex DATATYPE
+
+
